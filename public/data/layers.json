@@ -1,0 +1,4 @@
+[
+  { "id": "places", "title": "Place names", "group": "Places", "file": "places.json", "type": "places", "visible": true },
+  { "id": "voyage", "title": "HMS Experiment, 1797", "group": "Voyages", "file": "voyage.json", "type": "voyage", "color": "#ffb000", "visible": false }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "balliceaux-map",
+  "version": "1.0.0",
+  "description": "Web map platform for research on the Garifuna genocide on Balliceaux (skeleton)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "d3": "^7.9.2",
+    "maplibre-gl": "^6.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "type": "module"
+}
